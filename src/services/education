@@ -1,0 +1,18 @@
+import context from "./context"
+
+
+
+const getEducation=()=>{
+  return context.get(`/education`)
+}
+const addEducation=(data)=>{
+    return context.post('/education',data)
+}
+const updateEducation = (id, data) => {
+  return context.patch(`/education/${id}`, data);
+};
+const deleteEducation=(id)=>
+{
+    return context.delete(`/education/${id}`)
+}
+export default{getEducation,addEducation,updateEducation,deleteEducation}
